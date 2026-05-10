@@ -1,0 +1,21 @@
+1. 30-Day Mastery Blueprint
+"Build a comprehensive 30-day learning plan for mastering [skill]. Divide it into daily or weekly phases, clarify what to study, what to practice, and what results I should reach at each phase to advance effectively."
+
+2. Hands-On Learning Method
+"Teach me [skill] mainly through practical tasks and active practice. Create straightforward exercises, drills, or small projects that require me to use what I learn rather than simply reading or memorizing content."
+
+3. Expert Skill Mentor
+"Act as a seasoned instructor and practitioner with extensive real-world expertise in [skill]. Guide me through this skill from beginner to advanced in 30 days. Prioritize hands-on understanding, solid fundamentals, and practical application over theoretical or academic explanations."
+
+4. Real-World Skill Application
+"Demonstrate how [Insert skill] is genuinely applied in real-world contexts. Provide concrete examples, situations, or use cases and clarify how to implement the skill properly in each instance."
+
+5. Mastery Mindset & Expert Strategy
+"Describe how experts approach [skill] differently. Teach me the perspective, decision-making framework, and problem-solving techniques that distinguish professionals from novices."
+
+6. Skill Assessment & Progress Review
+"Evaluate my current grasp of [skill]. Pose relevant questions or assign tasks to gauge my level, then specify clearly what I should strengthen before advancing further."
+
+7. Real-World Readiness Evaluation
+"Assess whether I'm prepared to apply [skill] confidently in practical scenarios. Point out any lingering weaknesses and outline a clear action plan to achieve complete proficiency."
+
